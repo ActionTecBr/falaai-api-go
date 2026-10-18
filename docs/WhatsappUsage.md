@@ -6,19 +6,22 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Conversations** | **int32** | Number of conversations returned | 
 **Characters** | **int32** | Total characters across conversations | 
-**Expressions** | **int32** | Expression tokens across conversations (sticker/emoji/gif) | 
+**Expressions** | **int32** | Chargeable expression occurrences (figurinha+GIF+emoji); 0 quando expression&#x3D;false | 
+**ExpressionsFigurinha** | **int32** | Figurinha occurrences (cobra 0,15 cada quando expression&#x3D;true) | 
+**ExpressionsGif** | **int32** | GIF occurrences (cobra 0,18 cada quando expression&#x3D;true) | 
+**ExpressionsEmoji** | **int32** | Emoji occurrences (cobra 0,1 cada quando expression&#x3D;true) | 
 **VoiceNotes** | **int32** | Voice notes (PTT) resolved to text | 
-**ConversationCredits** | **int32** | Credits for conversations (2 each) | 
-**ExpressionCredits** | **float32** | Credits for expressions (0.2 each) | 
-**AudioCredits** | **float32** | Credits for audio duration (0.2 per second) | 
-**CreditsConsumed** | **int32** | Total credits &#x3D; ceil(conversation_credits + expression_credits + audio_credits) | 
+**ConversationCredits** | **float32** | Credits for conversations (0,15 each) | 
+**ExpressionCredits** | **float32** | Credits for expressions (figurinha 0,15 / GIF 0,18 / emoji 0,1) | 
+**AudioCredits** | **float32** | Credits for transcribed voice seconds (0,19 per second; 0 quando voice_note&#x3D;false) | 
+**CreditsConsumed** | **float32** | Total credits &#x3D; round(conversation_credits + expression_credits + audio_credits, 2) | 
 **ProcessingMs** | **int32** | Total processing time in milliseconds | 
 
 ## Methods
 
 ### NewWhatsappUsage
 
-`func NewWhatsappUsage(conversations int32, characters int32, expressions int32, voiceNotes int32, conversationCredits int32, expressionCredits float32, audioCredits float32, creditsConsumed int32, processingMs int32, ) *WhatsappUsage`
+`func NewWhatsappUsage(conversations int32, characters int32, expressions int32, expressionsFigurinha int32, expressionsGif int32, expressionsEmoji int32, voiceNotes int32, conversationCredits float32, expressionCredits float32, audioCredits float32, creditsConsumed float32, processingMs int32, ) *WhatsappUsage`
 
 NewWhatsappUsage instantiates a new WhatsappUsage object
 This constructor will assign default values to properties that have it defined,
@@ -93,6 +96,66 @@ and a boolean to check if the value has been set.
 SetExpressions sets Expressions field to given value.
 
 
+### GetExpressionsFigurinha
+
+`func (o *WhatsappUsage) GetExpressionsFigurinha() int32`
+
+GetExpressionsFigurinha returns the ExpressionsFigurinha field if non-nil, zero value otherwise.
+
+### GetExpressionsFigurinhaOk
+
+`func (o *WhatsappUsage) GetExpressionsFigurinhaOk() (*int32, bool)`
+
+GetExpressionsFigurinhaOk returns a tuple with the ExpressionsFigurinha field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExpressionsFigurinha
+
+`func (o *WhatsappUsage) SetExpressionsFigurinha(v int32)`
+
+SetExpressionsFigurinha sets ExpressionsFigurinha field to given value.
+
+
+### GetExpressionsGif
+
+`func (o *WhatsappUsage) GetExpressionsGif() int32`
+
+GetExpressionsGif returns the ExpressionsGif field if non-nil, zero value otherwise.
+
+### GetExpressionsGifOk
+
+`func (o *WhatsappUsage) GetExpressionsGifOk() (*int32, bool)`
+
+GetExpressionsGifOk returns a tuple with the ExpressionsGif field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExpressionsGif
+
+`func (o *WhatsappUsage) SetExpressionsGif(v int32)`
+
+SetExpressionsGif sets ExpressionsGif field to given value.
+
+
+### GetExpressionsEmoji
+
+`func (o *WhatsappUsage) GetExpressionsEmoji() int32`
+
+GetExpressionsEmoji returns the ExpressionsEmoji field if non-nil, zero value otherwise.
+
+### GetExpressionsEmojiOk
+
+`func (o *WhatsappUsage) GetExpressionsEmojiOk() (*int32, bool)`
+
+GetExpressionsEmojiOk returns a tuple with the ExpressionsEmoji field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExpressionsEmoji
+
+`func (o *WhatsappUsage) SetExpressionsEmoji(v int32)`
+
+SetExpressionsEmoji sets ExpressionsEmoji field to given value.
+
+
 ### GetVoiceNotes
 
 `func (o *WhatsappUsage) GetVoiceNotes() int32`
@@ -115,20 +178,20 @@ SetVoiceNotes sets VoiceNotes field to given value.
 
 ### GetConversationCredits
 
-`func (o *WhatsappUsage) GetConversationCredits() int32`
+`func (o *WhatsappUsage) GetConversationCredits() float32`
 
 GetConversationCredits returns the ConversationCredits field if non-nil, zero value otherwise.
 
 ### GetConversationCreditsOk
 
-`func (o *WhatsappUsage) GetConversationCreditsOk() (*int32, bool)`
+`func (o *WhatsappUsage) GetConversationCreditsOk() (*float32, bool)`
 
 GetConversationCreditsOk returns a tuple with the ConversationCredits field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetConversationCredits
 
-`func (o *WhatsappUsage) SetConversationCredits(v int32)`
+`func (o *WhatsappUsage) SetConversationCredits(v float32)`
 
 SetConversationCredits sets ConversationCredits field to given value.
 
@@ -175,20 +238,20 @@ SetAudioCredits sets AudioCredits field to given value.
 
 ### GetCreditsConsumed
 
-`func (o *WhatsappUsage) GetCreditsConsumed() int32`
+`func (o *WhatsappUsage) GetCreditsConsumed() float32`
 
 GetCreditsConsumed returns the CreditsConsumed field if non-nil, zero value otherwise.
 
 ### GetCreditsConsumedOk
 
-`func (o *WhatsappUsage) GetCreditsConsumedOk() (*int32, bool)`
+`func (o *WhatsappUsage) GetCreditsConsumedOk() (*float32, bool)`
 
 GetCreditsConsumedOk returns a tuple with the CreditsConsumed field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetCreditsConsumed
 
-`func (o *WhatsappUsage) SetCreditsConsumed(v int32)`
+`func (o *WhatsappUsage) SetCreditsConsumed(v float32)`
 
 SetCreditsConsumed sets CreditsConsumed field to given value.
 

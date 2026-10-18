@@ -6,7 +6,6 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **RiskOrigin** | Pointer to **string** | Risk origin | [optional] 
 **HasZeroToleranceViolation** | Pointer to **bool** | Has zero-tolerance violation | [optional] 
-**DeterministicValidatorChanges** | Pointer to **[]interface{}** | Deterministic validator changes | [optional] [default to {}]
 
 ## Methods
 
@@ -76,31 +75,6 @@ SetHasZeroToleranceViolation sets HasZeroToleranceViolation field to given value
 `func (o *RiskAuditAuditDecisionsV2) HasHasZeroToleranceViolation() bool`
 
 HasHasZeroToleranceViolation returns a boolean if a field has been set.
-
-### GetDeterministicValidatorChanges
-
-`func (o *RiskAuditAuditDecisionsV2) GetDeterministicValidatorChanges() []interface{}`
-
-GetDeterministicValidatorChanges returns the DeterministicValidatorChanges field if non-nil, zero value otherwise.
-
-### GetDeterministicValidatorChangesOk
-
-`func (o *RiskAuditAuditDecisionsV2) GetDeterministicValidatorChangesOk() (*[]interface{}, bool)`
-
-GetDeterministicValidatorChangesOk returns a tuple with the DeterministicValidatorChanges field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDeterministicValidatorChanges
-
-`func (o *RiskAuditAuditDecisionsV2) SetDeterministicValidatorChanges(v []interface{})`
-
-SetDeterministicValidatorChanges sets DeterministicValidatorChanges field to given value.
-
-### HasDeterministicValidatorChanges
-
-`func (o *RiskAuditAuditDecisionsV2) HasDeterministicValidatorChanges() bool`
-
-HasDeterministicValidatorChanges returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

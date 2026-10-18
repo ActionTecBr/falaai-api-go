@@ -17,7 +17,9 @@ func main() {
 		panic(err)
 	}
 
-	// REQUIRED: file (.zip/.txt export), start, end, timezone, date_format + Authorization
+	// EXTRACAO real (debita creditos) por VARIAS janelas - selecao = UNIAO das sobreposicoes (dedup).
+	// windows NAO combina com start/end (400 invalid_windows); a 2a janela e um exemplo.
+	// REQUIRED: file (.zip/.txt export), windows, timezone, date_format + Authorization
 	// OPTIONAL: gap_minutes (default 720) | min_messages (default 2) | client_reference_id
 	f, err := os.Open("demo_whatsapp.zip")
 	if err != nil {
@@ -27,8 +29,7 @@ func main() {
 
 	resp, _, err := client.WhatsappAPI.ExtractConversationsV1WhatsappExtractConversationsPost(context.Background()).
 		File(f).
-		Start("2024-01-01 00:00").
-		End("2024-12-31 23:59").
+		Windows(`[{"start":"2024-01-01 00:00","end":"2024-12-31 23:59"},{"start":"06/03/2024 09:00","end":"06/03/2024 12:00"}]`).
 		Timezone("-3").
 		DateFormat("day_first").
 		GapMinutes(720).

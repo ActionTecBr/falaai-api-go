@@ -5,14 +5,14 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Characters** | **int32** | Total characters analyzed | 
-**CreditsConsumed** | **int32** | Credits consumed: max(ceil(chars/500)*3, 3) * 5 | 
+**CreditsConsumed** | **float32** | Credits consumed: per character, round(max(characters, 500) * 0.03, 2) | 
 **ProcessingMs** | **int32** | Total processing time in milliseconds | 
 
 ## Methods
 
 ### NewDiagnosticUsage
 
-`func NewDiagnosticUsage(characters int32, creditsConsumed int32, processingMs int32, ) *DiagnosticUsage`
+`func NewDiagnosticUsage(characters int32, creditsConsumed float32, processingMs int32, ) *DiagnosticUsage`
 
 NewDiagnosticUsage instantiates a new DiagnosticUsage object
 This constructor will assign default values to properties that have it defined,
@@ -49,20 +49,20 @@ SetCharacters sets Characters field to given value.
 
 ### GetCreditsConsumed
 
-`func (o *DiagnosticUsage) GetCreditsConsumed() int32`
+`func (o *DiagnosticUsage) GetCreditsConsumed() float32`
 
 GetCreditsConsumed returns the CreditsConsumed field if non-nil, zero value otherwise.
 
 ### GetCreditsConsumedOk
 
-`func (o *DiagnosticUsage) GetCreditsConsumedOk() (*int32, bool)`
+`func (o *DiagnosticUsage) GetCreditsConsumedOk() (*float32, bool)`
 
 GetCreditsConsumedOk returns a tuple with the CreditsConsumed field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetCreditsConsumed
 
-`func (o *DiagnosticUsage) SetCreditsConsumed(v int32)`
+`func (o *DiagnosticUsage) SetCreditsConsumed(v float32)`
 
 SetCreditsConsumed sets CreditsConsumed field to given value.
 

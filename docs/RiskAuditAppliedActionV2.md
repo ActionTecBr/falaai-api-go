@@ -8,8 +8,6 @@ Name | Type | Description | Notes
 **Label** | **string** | Action label | 
 **Description** | **string** | Action description | 
 **Priority** | **string** | CRITICO/ALTO/MEDIO/BAIXO | 
-**Color** | Pointer to **string** | Color | [optional] [default to ""]
-**Icon** | Pointer to **string** | Icon | [optional] [default to ""]
 **Condition** | Pointer to **string** | Condition | [optional] 
 **Reason** | Pointer to **string** | Reason | [optional] [default to ""]
 
@@ -111,56 +109,6 @@ and a boolean to check if the value has been set.
 
 SetPriority sets Priority field to given value.
 
-
-### GetColor
-
-`func (o *RiskAuditAppliedActionV2) GetColor() string`
-
-GetColor returns the Color field if non-nil, zero value otherwise.
-
-### GetColorOk
-
-`func (o *RiskAuditAppliedActionV2) GetColorOk() (*string, bool)`
-
-GetColorOk returns a tuple with the Color field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetColor
-
-`func (o *RiskAuditAppliedActionV2) SetColor(v string)`
-
-SetColor sets Color field to given value.
-
-### HasColor
-
-`func (o *RiskAuditAppliedActionV2) HasColor() bool`
-
-HasColor returns a boolean if a field has been set.
-
-### GetIcon
-
-`func (o *RiskAuditAppliedActionV2) GetIcon() string`
-
-GetIcon returns the Icon field if non-nil, zero value otherwise.
-
-### GetIconOk
-
-`func (o *RiskAuditAppliedActionV2) GetIconOk() (*string, bool)`
-
-GetIconOk returns a tuple with the Icon field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIcon
-
-`func (o *RiskAuditAppliedActionV2) SetIcon(v string)`
-
-SetIcon sets Icon field to given value.
-
-### HasIcon
-
-`func (o *RiskAuditAppliedActionV2) HasIcon() bool`
-
-HasIcon returns a boolean if a field has been set.
 
 ### GetCondition
 

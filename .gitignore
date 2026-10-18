@@ -10,3 +10,6 @@ examples/_generate_*.mjs
 # Go
 *.test
 *.out
+
+# Lixeira (deletar/) - NUNCA versionar (v1.27.0)
+deletar/

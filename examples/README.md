@@ -1,9 +1,9 @@
 # sdks/go/examples - exemplos go (canonicos)
 
-@version 1.4.0 | criado: 28/09/2026 17:22 | atualizado: 12/10/2026 17:09
+@version 1.4.0 | criado: 15/10/2026 18:48 | atualizado: 18/10/2026 00:24
 
 ## O que e
-Os 4 exemplos go (go) dos endpoints da API, EXPORTADOS DA LANDING PAGE (fonte unica
+Os 7 exemplos go (.go) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
 de verdade). Nunca editados a mao.
 
 ## Fonte unica de verdade
@@ -31,18 +31,20 @@ _generate_go_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 12/10/2026 17:09 | verificacao (--check) | OK - 5 exemplos go 100% conforme a landing. |
+| 18/10/2026 00:24 | exportacao | OK - 7 exemplos go exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| health.go | GET  /v1/health | ok | 12/10/2026 15:06 |
-| transcribe.go | POST /v1/audio/transcriptions | ok | 12/10/2026 15:06 |
-| diagnose.go | POST /v1/analyze/diagnostic | ok | 12/10/2026 15:06 |
-| audit.go | POST /v1/analyze/riskAudit | ok | 12/10/2026 15:06 |
-| whatsapp.go | whatsapp.go | ok | 12/10/2026 15:06 |
+| health.go | GET  /v1/health | exportado (450 chars) | 18/10/2026 00:24 |
+| transcribe.go | POST /v1/audio/transcriptions | exportado (934 chars) | 18/10/2026 00:24 |
+| diagnose.go | POST /v1/analyze/diagnostic | exportado (4792 chars) | 18/10/2026 00:24 |
+| audit.go | POST /v1/analyze/riskAudit | exportado (3579 chars) | 18/10/2026 00:24 |
+| whatsapp_preview.go | POST /v1/whatsapp/extractConversations | exportado (1094 chars) | 18/10/2026 00:24 |
+| whatsapp_periodo.go | POST /v1/whatsapp/extractConversations | exportado (1109 chars) | 18/10/2026 00:24 |
+| whatsapp_janelas.go | POST /v1/whatsapp/extractConversations | exportado (1196 chars) | 18/10/2026 00:24 |
 
 ## Datas
-- Criacao:     28/09/2026 17:22
-- Atualizacao: 12/10/2026 17:09
+- Criacao:     15/10/2026 18:48
+- Atualizacao: 18/10/2026 00:24
 
 Gerado automaticamente por _generate_go_examples.mjs - NAO edite a mao.

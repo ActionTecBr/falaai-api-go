@@ -38,6 +38,7 @@ docs/LocationInner.md
 docs/MessageResponse.md
 docs/Participant.md
 docs/ParticipantDiagnostic.md
+docs/ResponseExtractConversationsV1WhatsappExtractconversationsPost.md
 docs/RiskAuditAnalysisV2.md
 docs/RiskAuditAppliedActionV2.md
 docs/RiskAuditAudioEventModelV2.md
@@ -78,6 +79,13 @@ docs/WhatsappAPI.md
 docs/WhatsappConversation.md
 docs/WhatsappConversationsResponse.md
 docs/WhatsappMeta.md
+docs/WhatsappPreviewItem.md
+docs/WhatsappPreviewItemBreakdown.md
+docs/WhatsappPreviewItemCredits.md
+docs/WhatsappPreviewItemMedia.md
+docs/WhatsappPreviewParams.md
+docs/WhatsappPreviewResponse.md
+docs/WhatsappPreviewWindow.md
 docs/WhatsappSpeaker.md
 docs/WhatsappUsage.md
 git_push.sh
@@ -105,6 +113,7 @@ model_location_inner.go
 model_message_response.go
 model_participant.go
 model_participant_diagnostic.go
+model_response_extract_conversations_v1_whatsapp_extractconversations_post.go
 model_risk_audit_analysis_v2.go
 model_risk_audit_applied_action_v2.go
 model_risk_audit_audio_event_model_v2.go
@@ -140,6 +149,13 @@ model_webhook_list_response.go
 model_whatsapp_conversation.go
 model_whatsapp_conversations_response.go
 model_whatsapp_meta.go
+model_whatsapp_preview_item.go
+model_whatsapp_preview_item_breakdown.go
+model_whatsapp_preview_item_credits.go
+model_whatsapp_preview_item_media.go
+model_whatsapp_preview_params.go
+model_whatsapp_preview_response.go
+model_whatsapp_preview_window.go
 model_whatsapp_speaker.go
 model_whatsapp_usage.go
 response.go

@@ -21,12 +21,13 @@ Name | Type | Description | Notes
 **ConversationsSelected** | **int32** | Final conversations returned | 
 **VoiceNote** | **bool** | Voice/video medias were transcribed | 
 **Expression** | **bool** | Visual expressions were described | 
+**Windows** | **int32** | Explicit windows used (0 &#x3D; simple start/end range) | 
 
 ## Methods
 
 ### NewWhatsappMeta
 
-`func NewWhatsappMeta(file string, chatTxt string, format string, dateFormat string, timezone string, start string, end string, gapMinutes float32, minMessages int32, turns int32, systemLines int32, conversationsTotal int32, conversationsInWindow int32, monologuesDropped int32, conversationsSelected int32, voiceNote bool, expression bool, ) *WhatsappMeta`
+`func NewWhatsappMeta(file string, chatTxt string, format string, dateFormat string, timezone string, start string, end string, gapMinutes float32, minMessages int32, turns int32, systemLines int32, conversationsTotal int32, conversationsInWindow int32, monologuesDropped int32, conversationsSelected int32, voiceNote bool, expression bool, windows int32, ) *WhatsappMeta`
 
 NewWhatsappMeta instantiates a new WhatsappMeta object
 This constructor will assign default values to properties that have it defined,
@@ -379,6 +380,26 @@ and a boolean to check if the value has been set.
 `func (o *WhatsappMeta) SetExpression(v bool)`
 
 SetExpression sets Expression field to given value.
+
+
+### GetWindows
+
+`func (o *WhatsappMeta) GetWindows() int32`
+
+GetWindows returns the Windows field if non-nil, zero value otherwise.
+
+### GetWindowsOk
+
+`func (o *WhatsappMeta) GetWindowsOk() (*int32, bool)`
+
+GetWindowsOk returns a tuple with the Windows field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWindows
+
+`func (o *WhatsappMeta) SetWindows(v int32)`
+
+SetWindows sets Windows field to given value.
 
 
 

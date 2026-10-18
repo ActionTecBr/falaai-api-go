@@ -11,8 +11,6 @@ Name | Type | Description | Notes
 **Blocked** | Pointer to **int32** | Blocked detections | [optional] 
 **AudioEventsUsed** | Pointer to **int32** | Audio events used | [optional] 
 **AudioEventsAggravated** | Pointer to **int32** | Audio events aggravated | [optional] 
-**MacAudioApplied** | Pointer to **interface{}** | MAC audio applied | [optional] 
-**MvadApplied** | Pointer to **interface{}** | MVAD applied | [optional] 
 **TotalParticipants** | Pointer to **int32** | Total participants | [optional] 
 **TotalAgents** | Pointer to **int32** | Total agents | [optional] 
 **TotalClients** | Pointer to **int32** | Total clients | [optional] 
@@ -215,76 +213,6 @@ SetAudioEventsAggravated sets AudioEventsAggravated field to given value.
 
 HasAudioEventsAggravated returns a boolean if a field has been set.
 
-### GetMacAudioApplied
-
-`func (o *RiskAuditSummaryV2) GetMacAudioApplied() interface{}`
-
-GetMacAudioApplied returns the MacAudioApplied field if non-nil, zero value otherwise.
-
-### GetMacAudioAppliedOk
-
-`func (o *RiskAuditSummaryV2) GetMacAudioAppliedOk() (*interface{}, bool)`
-
-GetMacAudioAppliedOk returns a tuple with the MacAudioApplied field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMacAudioApplied
-
-`func (o *RiskAuditSummaryV2) SetMacAudioApplied(v interface{})`
-
-SetMacAudioApplied sets MacAudioApplied field to given value.
-
-### HasMacAudioApplied
-
-`func (o *RiskAuditSummaryV2) HasMacAudioApplied() bool`
-
-HasMacAudioApplied returns a boolean if a field has been set.
-
-### SetMacAudioAppliedNil
-
-`func (o *RiskAuditSummaryV2) SetMacAudioAppliedNil(b bool)`
-
- SetMacAudioAppliedNil sets the value for MacAudioApplied to be an explicit nil
-
-### UnsetMacAudioApplied
-`func (o *RiskAuditSummaryV2) UnsetMacAudioApplied()`
-
-UnsetMacAudioApplied ensures that no value is present for MacAudioApplied, not even an explicit nil
-### GetMvadApplied
-
-`func (o *RiskAuditSummaryV2) GetMvadApplied() interface{}`
-
-GetMvadApplied returns the MvadApplied field if non-nil, zero value otherwise.
-
-### GetMvadAppliedOk
-
-`func (o *RiskAuditSummaryV2) GetMvadAppliedOk() (*interface{}, bool)`
-
-GetMvadAppliedOk returns a tuple with the MvadApplied field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMvadApplied
-
-`func (o *RiskAuditSummaryV2) SetMvadApplied(v interface{})`
-
-SetMvadApplied sets MvadApplied field to given value.
-
-### HasMvadApplied
-
-`func (o *RiskAuditSummaryV2) HasMvadApplied() bool`
-
-HasMvadApplied returns a boolean if a field has been set.
-
-### SetMvadAppliedNil
-
-`func (o *RiskAuditSummaryV2) SetMvadAppliedNil(b bool)`
-
- SetMvadAppliedNil sets the value for MvadApplied to be an explicit nil
-
-### UnsetMvadApplied
-`func (o *RiskAuditSummaryV2) UnsetMvadApplied()`
-
-UnsetMvadApplied ensures that no value is present for MvadApplied, not even an explicit nil
 ### GetTotalParticipants
 
 `func (o *RiskAuditSummaryV2) GetTotalParticipants() int32`

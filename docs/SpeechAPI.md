@@ -14,6 +14,8 @@ Method | HTTP request | Description
 
 Transcribe audio to text
 
+
+
 ### Example
 
 ```go

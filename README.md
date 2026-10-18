@@ -50,6 +50,8 @@ FALAAI_API_KEY=fai_xxxxxxxx
 
 ### 3. Transcribe a call (audio -> text)
 
+> No audio file? See **[audio help](https://falaai.action.tec.br/api/audio-help)** for accepted formats and limits.
+
 ```go
 package main
 
@@ -113,6 +115,7 @@ Expected response (abridged):
 
 ```go
 transcript := "Good morning, how can I help? I need to cancel my subscription."
+dialog := "Speaker 1: [00:00:00.100 - 00:00:03.100] Good morning, how can I help?\nSpeaker 2: [00:00:03.100 - 00:00:06.200] I need to cancel my subscription."
 
 // 5 analyses in one call: summary, reason, action, topic, sentiment
 diag, err := client.CreateDiagnostic(context.Background(), falaai.DiagnosticParams{
@@ -121,9 +124,9 @@ diag, err := client.CreateDiagnostic(context.Background(), falaai.DiagnosticPara
 	DurationSeconds: 81.46,
 })
 
-// Compliance risk score + violations + auditable report
+// Compliance risk score + violations + auditable report (Risk Audit requires a diarized 'dialog', not 'text')
 audit, err := client.CreateAudit(context.Background(), falaai.AuditParams{
-	Text:             &transcript,
+	Dialog:           dialog,
 	Language:         "pt-BR",
 	ResponseLanguage: "pt-BR",
 	DurationSeconds:  81.46,
@@ -172,6 +175,8 @@ FalaAI is **language-independent** - integrate at **any point** of your pipeline
 
 > These are **integration examples**, not certified native integrations. Any platform can integrate through **REST / cURL** - the standard, language-independent path. Native ingestion connectors are on the roadmap.
 
+**This SDK's language (Go):** FalaAI is language-independent; this package targets **Go** backends (your target platform does not need to be built in Go).
+
 ## BYOT - Bring Your Own Transcription
 
 Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
@@ -192,7 +197,7 @@ Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Tr
 
 ## Examples
 
-Runnable examples in [`examples/`](./examples): `health.go`, `transcribe.go`, `diagnose.go`, `audit.go`, `whatsapp.go`.
+Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-go/tree/main/examples): `health.go`, `transcribe.go`, `diagnose.go`, `audit.go`, `whatsapp.go`.
 
 ## Authentication
 
@@ -222,7 +227,7 @@ fmt.Println(health.Status)
 | Requirement | Version |
 |---|---|
 | Go | 1.24+ |
-| API | v1.21.54 |
+| API | v1.21.67 |
 
 ## Documentation
 
@@ -235,7 +240,7 @@ fmt.Println(health.Status)
 
 ## Versioning
 
-Semantic versioning; tagged `v<version>` (tracks the API version `1.21.54`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-go/releases).
+Semantic versioning; tagged `v<version>` (tracks the API version `1.21.67`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-go/releases).
 
 ## Security
 

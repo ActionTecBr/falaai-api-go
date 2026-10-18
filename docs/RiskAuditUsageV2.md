@@ -5,14 +5,14 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Characters** | **int32** | Characters analyzed | 
-**CreditsConsumed** | **int32** | Credits consumed | 
+**CreditsConsumed** | **float32** | Credits consumed | 
 **ProcessingMs** | **int32** | Processing time (ms) | 
 
 ## Methods
 
 ### NewRiskAuditUsageV2
 
-`func NewRiskAuditUsageV2(characters int32, creditsConsumed int32, processingMs int32, ) *RiskAuditUsageV2`
+`func NewRiskAuditUsageV2(characters int32, creditsConsumed float32, processingMs int32, ) *RiskAuditUsageV2`
 
 NewRiskAuditUsageV2 instantiates a new RiskAuditUsageV2 object
 This constructor will assign default values to properties that have it defined,
@@ -49,20 +49,20 @@ SetCharacters sets Characters field to given value.
 
 ### GetCreditsConsumed
 
-`func (o *RiskAuditUsageV2) GetCreditsConsumed() int32`
+`func (o *RiskAuditUsageV2) GetCreditsConsumed() float32`
 
 GetCreditsConsumed returns the CreditsConsumed field if non-nil, zero value otherwise.
 
 ### GetCreditsConsumedOk
 
-`func (o *RiskAuditUsageV2) GetCreditsConsumedOk() (*int32, bool)`
+`func (o *RiskAuditUsageV2) GetCreditsConsumedOk() (*float32, bool)`
 
 GetCreditsConsumedOk returns a tuple with the CreditsConsumed field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetCreditsConsumed
 
-`func (o *RiskAuditUsageV2) SetCreditsConsumed(v int32)`
+`func (o *RiskAuditUsageV2) SetCreditsConsumed(v float32)`
 
 SetCreditsConsumed sets CreditsConsumed field to given value.
 

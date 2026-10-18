@@ -5,14 +5,14 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **AudioSeconds** | **float32** | Actual audio duration processed in seconds | 
-**CreditsConsumed** | **int32** | Number of credits consumed in this request | 
+**CreditsConsumed** | **float32** | Number of credits consumed in this request | 
 **ProcessingMs** | **int32** | Total processing time in milliseconds | 
 
 ## Methods
 
 ### NewTranscriptionUsage
 
-`func NewTranscriptionUsage(audioSeconds float32, creditsConsumed int32, processingMs int32, ) *TranscriptionUsage`
+`func NewTranscriptionUsage(audioSeconds float32, creditsConsumed float32, processingMs int32, ) *TranscriptionUsage`
 
 NewTranscriptionUsage instantiates a new TranscriptionUsage object
 This constructor will assign default values to properties that have it defined,
@@ -49,20 +49,20 @@ SetAudioSeconds sets AudioSeconds field to given value.
 
 ### GetCreditsConsumed
 
-`func (o *TranscriptionUsage) GetCreditsConsumed() int32`
+`func (o *TranscriptionUsage) GetCreditsConsumed() float32`
 
 GetCreditsConsumed returns the CreditsConsumed field if non-nil, zero value otherwise.
 
 ### GetCreditsConsumedOk
 
-`func (o *TranscriptionUsage) GetCreditsConsumedOk() (*int32, bool)`
+`func (o *TranscriptionUsage) GetCreditsConsumedOk() (*float32, bool)`
 
 GetCreditsConsumedOk returns a tuple with the CreditsConsumed field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetCreditsConsumed
 
-`func (o *TranscriptionUsage) SetCreditsConsumed(v int32)`
+`func (o *TranscriptionUsage) SetCreditsConsumed(v float32)`
 
 SetCreditsConsumed sets CreditsConsumed field to given value.
 

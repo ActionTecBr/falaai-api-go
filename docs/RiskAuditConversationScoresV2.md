@@ -12,7 +12,6 @@ Name | Type | Description | Notes
 **PositiveNegativeRatio** | Pointer to **interface{}** | Positive:negative ratio | [optional] 
 **GlobalRiskSeverity** | Pointer to **string** | Global risk severity code | [optional] 
 **GlobalRiskSeverityLabel** | Pointer to **string** | Global risk severity label | [optional] 
-**GlobalRiskSeverityColor** | Pointer to **string** | Global risk severity color | [optional] 
 **RiskLikelihoodAvg** | Pointer to **float32** | Risk likelihood avg | [optional] 
 **RiskImpactAvg** | Pointer to **float32** | Risk impact avg | [optional] 
 
@@ -264,31 +263,6 @@ SetGlobalRiskSeverityLabel sets GlobalRiskSeverityLabel field to given value.
 `func (o *RiskAuditConversationScoresV2) HasGlobalRiskSeverityLabel() bool`
 
 HasGlobalRiskSeverityLabel returns a boolean if a field has been set.
-
-### GetGlobalRiskSeverityColor
-
-`func (o *RiskAuditConversationScoresV2) GetGlobalRiskSeverityColor() string`
-
-GetGlobalRiskSeverityColor returns the GlobalRiskSeverityColor field if non-nil, zero value otherwise.
-
-### GetGlobalRiskSeverityColorOk
-
-`func (o *RiskAuditConversationScoresV2) GetGlobalRiskSeverityColorOk() (*string, bool)`
-
-GetGlobalRiskSeverityColorOk returns a tuple with the GlobalRiskSeverityColor field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetGlobalRiskSeverityColor
-
-`func (o *RiskAuditConversationScoresV2) SetGlobalRiskSeverityColor(v string)`
-
-SetGlobalRiskSeverityColor sets GlobalRiskSeverityColor field to given value.
-
-### HasGlobalRiskSeverityColor
-
-`func (o *RiskAuditConversationScoresV2) HasGlobalRiskSeverityColor() bool`
-
-HasGlobalRiskSeverityColor returns a boolean if a field has been set.
 
 ### GetRiskLikelihoodAvg
 

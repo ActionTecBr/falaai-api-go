@@ -15,6 +15,8 @@ Method | HTTP request | Description
 
 Analyze a call transcript — 5 parallel analyses
 
+
+
 ### Example
 
 ```go
@@ -78,6 +80,8 @@ Name | Type | Description  | Notes
 > RiskAuditV2Response CreateRiskAuditV1AnalyzeRiskAuditPost(ctx).RiskAuditRequest(riskAuditRequest).Execute()
 
 Compliance Risk Audit — conversation compliance analysis
+
+
 
 ### Example
 

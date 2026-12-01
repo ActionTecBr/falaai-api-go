@@ -19,7 +19,7 @@ FalaAI is a set of **independent REST APIs**. You **do not** need FalaAI Transcr
 | An existing transcript | `CreateDiagnostic` |
 | A transcript needing compliance analysis | `CreateAudit` |
 | An existing transcript needing both | `CreateDiagnostic` + `CreateAudit` |
-| Your own STT provider (Whisper, Deepgram...) | Skip `CreateTranscription` |
+| Your own speech-to-text provider | Skip `CreateTranscription` |
 
 ```text
 Your STT                             ->  FalaAI Diagnostic  ->  FalaAI Risk Audit
@@ -179,7 +179,7 @@ FalaAI is **language-independent** - integrate at **any point** of your pipeline
 
 ## BYOT - Bring Your Own Transcription
 
-Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
+Already have speech-to-text (your own engine or provider)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
 
 ## SDK surface (Go)
 
@@ -197,7 +197,7 @@ Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Tr
 
 ## Examples
 
-Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-go/tree/main/examples): `health.go`, `transcribe.go`, `diagnose.go`, `audit.go`, `whatsapp.go`.
+Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-go/tree/main/examples): `health.go`, `transcribe.go`, `diagnose.go`, `audit.go`, `whatsapp_preview.go`, `whatsapp_periodo.go`, `whatsapp_janelas.go`.
 
 ## Authentication
 
@@ -227,7 +227,7 @@ fmt.Println(health.Status)
 | Requirement | Version |
 |---|---|
 | Go | 1.24+ |
-| API | v1.21.67 |
+| API | v2.21.273 |
 
 ## Documentation
 
@@ -240,7 +240,7 @@ fmt.Println(health.Status)
 
 ## Versioning
 
-Semantic versioning; tagged `v<version>` (tracks the API version `1.21.67`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-go/releases).
+Semantic versioning; tagged `v<version>` (tracks the API version `2.21.273`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-go/releases).
 
 ## Security
 

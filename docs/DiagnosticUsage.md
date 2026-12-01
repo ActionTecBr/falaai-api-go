@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Characters** | **int32** | Total characters analyzed | 
-**CreditsConsumed** | **float32** | Credits consumed: per character, round(max(characters, 500) * 0.03, 2) | 
+**CreditsConsumed** | **float32** | Credits consumed: per character, round(max(characters, 667) * 0.14, 2), plus round(audio_events * 10.0, 2) | 
 **ProcessingMs** | **int32** | Total processing time in milliseconds | 
 
 ## Methods

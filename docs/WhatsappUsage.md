@@ -7,13 +7,13 @@ Name | Type | Description | Notes
 **Conversations** | **int32** | Number of conversations returned | 
 **Characters** | **int32** | Total characters across conversations | 
 **Expressions** | **int32** | Chargeable expression occurrences (figurinha+GIF+emoji); 0 quando expression&#x3D;false | 
-**ExpressionsFigurinha** | **int32** | Figurinha occurrences (cobra 0,15 cada quando expression&#x3D;true) | 
-**ExpressionsGif** | **int32** | GIF occurrences (cobra 0,18 cada quando expression&#x3D;true) | 
-**ExpressionsEmoji** | **int32** | Emoji occurrences (cobra 0,1 cada quando expression&#x3D;true) | 
+**ExpressionsFigurinha** | **int32** | Figurinha occurrences (cobra 0.8 cada quando expression&#x3D;true) | 
+**ExpressionsGif** | **int32** | GIF occurrences (cobra 0.8 cada quando expression&#x3D;true) | 
+**ExpressionsEmoji** | **int32** | Emoji occurrences (cobra 0.5 cada quando expression&#x3D;true) | 
 **VoiceNotes** | **int32** | Voice notes (PTT) resolved to text | 
-**ConversationCredits** | **float32** | Credits for conversations (0,15 each) | 
-**ExpressionCredits** | **float32** | Credits for expressions (figurinha 0,15 / GIF 0,18 / emoji 0,1) | 
-**AudioCredits** | **float32** | Credits for transcribed voice seconds (0,19 per second; 0 quando voice_note&#x3D;false) | 
+**ConversationCredits** | **float32** | Credits for conversations (0.8 each) | 
+**ExpressionCredits** | **float32** | Credits for expressions (figurinha 0.8 / GIF 0.8 / emoji 0.5) | 
+**AudioCredits** | **float32** | Credits for transcribed voice seconds (1.6 per second, piso 5 s so quando ha audio; 0 quando voice_note&#x3D;false) | 
 **CreditsConsumed** | **float32** | Total credits &#x3D; round(conversation_credits + expression_credits + audio_credits, 2) | 
 **ProcessingMs** | **int32** | Total processing time in milliseconds | 
 

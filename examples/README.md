@@ -1,6 +1,6 @@
 # sdks/go/examples - exemplos go (canonicos)
 
-@version 1.4.0 | criado: 15/10/2026 18:48 | atualizado: 18/10/2026 00:24
+@version 1.4.0 | criado: 15/10/2026 18:48 | atualizado: 01/12/2026 01:35
 
 ## O que e
 Os 7 exemplos go (.go) - 4 endpoints + 3 variantes do WhatsApp - EXPORTADOS DA LANDING PAGE (fonte unica
@@ -31,20 +31,20 @@ _generate_go_examples.mjs (prefixo _ = ferramenta, nao exemplo)
 ## Relatorio da ultima execucao
 | Data | Modo | Resultado |
 |------|------|-----------|
-| 18/10/2026 00:24 | exportacao | OK - 7 exemplos go exportados da landing. |
+| 01/12/2026 01:35 | exportacao | OK - 7 exemplos go exportados da landing. |
 
 | Arquivo | Endpoint | Status | Gerado em |
 |---------|----------|--------|-----------|
-| health.go | GET  /v1/health | exportado (450 chars) | 18/10/2026 00:24 |
-| transcribe.go | POST /v1/audio/transcriptions | exportado (934 chars) | 18/10/2026 00:24 |
-| diagnose.go | POST /v1/analyze/diagnostic | exportado (4792 chars) | 18/10/2026 00:24 |
-| audit.go | POST /v1/analyze/riskAudit | exportado (3579 chars) | 18/10/2026 00:24 |
-| whatsapp_preview.go | POST /v1/whatsapp/extractConversations | exportado (1094 chars) | 18/10/2026 00:24 |
-| whatsapp_periodo.go | POST /v1/whatsapp/extractConversations | exportado (1109 chars) | 18/10/2026 00:24 |
-| whatsapp_janelas.go | POST /v1/whatsapp/extractConversations | exportado (1196 chars) | 18/10/2026 00:24 |
+| health.go | GET  /v1/health | exportado (450 chars) | 01/12/2026 01:35 |
+| transcribe.go | POST /v1/audio/transcriptions | exportado (934 chars) | 01/12/2026 01:35 |
+| diagnose.go | POST /v1/analyze/diagnostic | exportado (4792 chars) | 01/12/2026 01:35 |
+| audit.go | POST /v1/analyze/riskAudit | exportado (3579 chars) | 01/12/2026 01:35 |
+| whatsapp_preview.go | POST /v1/whatsapp/extractConversations | exportado (1094 chars) | 01/12/2026 01:35 |
+| whatsapp_periodo.go | POST /v1/whatsapp/extractConversations | exportado (1109 chars) | 01/12/2026 01:35 |
+| whatsapp_janelas.go | POST /v1/whatsapp/extractConversations | exportado (1196 chars) | 01/12/2026 01:35 |
 
 ## Datas
 - Criacao:     15/10/2026 18:48
-- Atualizacao: 18/10/2026 00:24
+- Atualizacao: 01/12/2026 01:35
 
 Gerado automaticamente por _generate_go_examples.mjs - NAO edite a mao.

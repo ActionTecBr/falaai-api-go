@@ -5,10 +5,12 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Interlocutor** | **string** | Exact speaker label from the dialog (e.g. &#39;Speaker 1&#39;) | 
-**Role** | Pointer to **string** | Role: agent | client | bot | agent_requester | agent_custodian (null when not informed/inferred) | [optional] 
+**Role** | Pointer to **string** | Role (always EN-US token): agent | client | bot | agent_requester | agent_custodian (null when not informed/inferred) | [optional] 
 **Name** | Pointer to **string** | Participant name if mentioned in the dialogue | [optional] 
 **Confidence** | Pointer to **string** | high | medium | low | [optional] 
-**Evidence** | Pointer to **string** | Exact verbatim quote supporting the role (no timestamps) | [optional] 
+**Source** | Pointer to **string** | Role source (input/inferred) | [optional] 
+**Evidence** | Pointer to **string** | Primeira evidencia valida (compatibilidade; no timestamps) | [optional] 
+**Evidences** | Pointer to **[]string** | Ate 3 evidencias literais discriminantes do papel | [optional] 
 
 ## Methods
 
@@ -124,6 +126,31 @@ SetConfidence sets Confidence field to given value.
 
 HasConfidence returns a boolean if a field has been set.
 
+### GetSource
+
+`func (o *ParticipantDiagnostic) GetSource() string`
+
+GetSource returns the Source field if non-nil, zero value otherwise.
+
+### GetSourceOk
+
+`func (o *ParticipantDiagnostic) GetSourceOk() (*string, bool)`
+
+GetSourceOk returns a tuple with the Source field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSource
+
+`func (o *ParticipantDiagnostic) SetSource(v string)`
+
+SetSource sets Source field to given value.
+
+### HasSource
+
+`func (o *ParticipantDiagnostic) HasSource() bool`
+
+HasSource returns a boolean if a field has been set.
+
 ### GetEvidence
 
 `func (o *ParticipantDiagnostic) GetEvidence() string`
@@ -148,6 +175,31 @@ SetEvidence sets Evidence field to given value.
 `func (o *ParticipantDiagnostic) HasEvidence() bool`
 
 HasEvidence returns a boolean if a field has been set.
+
+### GetEvidences
+
+`func (o *ParticipantDiagnostic) GetEvidences() []string`
+
+GetEvidences returns the Evidences field if non-nil, zero value otherwise.
+
+### GetEvidencesOk
+
+`func (o *ParticipantDiagnostic) GetEvidencesOk() (*[]string, bool)`
+
+GetEvidencesOk returns a tuple with the Evidences field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEvidences
+
+`func (o *ParticipantDiagnostic) SetEvidences(v []string)`
+
+SetEvidences sets Evidences field to given value.
+
+### HasEvidences
+
+`func (o *ParticipantDiagnostic) HasEvidences() bool`
+
+HasEvidences returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

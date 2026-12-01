@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **KeyId** | **string** | API key id | 
 **KeyName** | **string** | API key name | 
-**TotalCredits** | **int32** | Total credits consumed by the key | 
+**TotalCredits** | **float32** | Total credits consumed by the key | 
 **RequestCount** | **int32** | Number of requests | 
 **LastUsed** | Pointer to **string** | ISO 8601 of last use (null if never) | [optional] 
 
@@ -14,7 +14,7 @@ Name | Type | Description | Notes
 
 ### NewUsageByKeyItem
 
-`func NewUsageByKeyItem(keyId string, keyName string, totalCredits int32, requestCount int32, ) *UsageByKeyItem`
+`func NewUsageByKeyItem(keyId string, keyName string, totalCredits float32, requestCount int32, ) *UsageByKeyItem`
 
 NewUsageByKeyItem instantiates a new UsageByKeyItem object
 This constructor will assign default values to properties that have it defined,
@@ -71,20 +71,20 @@ SetKeyName sets KeyName field to given value.
 
 ### GetTotalCredits
 
-`func (o *UsageByKeyItem) GetTotalCredits() int32`
+`func (o *UsageByKeyItem) GetTotalCredits() float32`
 
 GetTotalCredits returns the TotalCredits field if non-nil, zero value otherwise.
 
 ### GetTotalCreditsOk
 
-`func (o *UsageByKeyItem) GetTotalCreditsOk() (*int32, bool)`
+`func (o *UsageByKeyItem) GetTotalCreditsOk() (*float32, bool)`
 
 GetTotalCreditsOk returns a tuple with the TotalCredits field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetTotalCredits
 
-`func (o *UsageByKeyItem) SetTotalCredits(v int32)`
+`func (o *UsageByKeyItem) SetTotalCredits(v float32)`
 
 SetTotalCredits sets TotalCredits field to given value.
 

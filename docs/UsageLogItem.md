@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Id** | **string** | Usage log entry id | 
 **Endpoint** | **string** | Endpoint called | 
-**CreditsCost** | **int32** | Credits consumed | 
+**CreditsCost** | **float32** | Credits consumed | 
 **Status** | **string** | Result status | 
 **ErrorsCount** | **int32** | Errors count | 
 **CreatedAt** | **string** | ISO 8601 timestamp | 
@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 
 ### NewUsageLogItem
 
-`func NewUsageLogItem(id string, endpoint string, creditsCost int32, status string, errorsCount int32, createdAt string, ) *UsageLogItem`
+`func NewUsageLogItem(id string, endpoint string, creditsCost float32, status string, errorsCount int32, createdAt string, ) *UsageLogItem`
 
 NewUsageLogItem instantiates a new UsageLogItem object
 This constructor will assign default values to properties that have it defined,
@@ -72,20 +72,20 @@ SetEndpoint sets Endpoint field to given value.
 
 ### GetCreditsCost
 
-`func (o *UsageLogItem) GetCreditsCost() int32`
+`func (o *UsageLogItem) GetCreditsCost() float32`
 
 GetCreditsCost returns the CreditsCost field if non-nil, zero value otherwise.
 
 ### GetCreditsCostOk
 
-`func (o *UsageLogItem) GetCreditsCostOk() (*int32, bool)`
+`func (o *UsageLogItem) GetCreditsCostOk() (*float32, bool)`
 
 GetCreditsCostOk returns a tuple with the CreditsCost field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetCreditsCost
 
-`func (o *UsageLogItem) SetCreditsCost(v int32)`
+`func (o *UsageLogItem) SetCreditsCost(v float32)`
 
 SetCreditsCost sets CreditsCost field to given value.
 

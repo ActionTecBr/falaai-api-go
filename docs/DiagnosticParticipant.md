@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Interlocutor** | **string** | Exact speaker label from the dialog (e.g. &#39;Speaker 1&#39;) | 
 **Name** | Pointer to **string** | Participant name (optional) | [optional] 
-**Role** | Pointer to **string** | agent | client | bot (optional — omit/empty when unknown) | [optional] 
+**Role** | Pointer to **string** | Role (always EN-US token): agent | client | bot | agent_requester | agent_custodian (optional — omit/empty when unknown) | [optional] 
 
 ## Methods
 

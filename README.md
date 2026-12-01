@@ -242,6 +242,8 @@ fmt.Println(health.Status)
 
 Semantic versioning; tagged `v<version>` (tracks the API version `2.21.273`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-go/releases).
 
+> **Go module versioning (major line v1):** a Go module whose path has no `/vN` suffix only accepts `v0`/`v1` tags, so the release tag packs the **contract major+minor** as `v1.<major*100+minor>.<patch>` — contract `2.21.273` → tag **`v1.221.273`**. The API contract version itself is always available at `GET /api/version` (`api_v2.21.273`).
+
 ## Security
 
 See [SECURITY.md](SECURITY.md). Never commit real keys — use environment variables.

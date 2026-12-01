@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Release tag follows the Go module rule (no `/vN` in the module path): contract `2.21.273` is tagged **`v1.221.273`** (`v1.<major*100+minor>.<patch>`). The previous tag `v2.21.273` was invalid for this module path and was removed.
+
 - Regenerated from the FalaAI API OpenAPI contract 2.21.273 (13 routes).
 - Documentation aligned with the current contract (WhatsApp examples: preview, single window and multiple windows).
 
